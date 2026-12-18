@@ -1,8 +1,9 @@
 {
+  "id": "./",
   "name": "SafeNet THCS Pro Mobile",
   "short_name": "SafeNet THCS",
   "description": "Nhận diện tin giả, quét OCR và rèn luyện kỹ năng an toàn số cho học sinh THCS.",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
